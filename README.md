@@ -6,13 +6,13 @@ The project analyses **48,620 order-line records** and presents the findings thr
 
 ## Dashboard Preview
 
-### 1. Sales Overview
+### Page 1: Home (KPIs, Trends & Category Breakdown)
 
-![Pizza Sales Dashboard - Home](dashboard_home.png)
+![Pizza Sales Dashboard Home](dashboard_home.png)
 
-### 2. Best and Worst Sellers
+### Page 2: Best & Worst Sellers
 
-![Pizza Sales Dashboard - Best and Worst Sellers](dashboard_best_worst.png)
+![Best and Worst Selling Pizzas](dashboard_best_worst.png)
 
 ## Project Objectives
 
